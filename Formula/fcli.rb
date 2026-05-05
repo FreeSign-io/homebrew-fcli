@@ -5,13 +5,13 @@
 class Fcli < Formula
   desc "Command-line tool for FreeSign — open-source eSignature."
   homepage "https://github.com/FreeSign-io/fcli"
-  version "0.1.0"
+  version "0.1.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.0/fcli_0.1.0_Darwin_x86_64.tar.gz"
-      sha256 "02b5ca1fd59af4e5e7144b8c8528d6ac47b9aeb221cf9c8f31b1a594aa7e9de3"
+      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.1/fcli_0.1.1_Darwin_x86_64.tar.gz"
+      sha256 "b2a4053f21781c6dee3fda057392b20d7f0a24b569d3ff6ee0ae6b5fd776457c"
 
       define_method(:install) do
         bin.install "fcli"
@@ -19,8 +19,8 @@ class Fcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.0/fcli_0.1.0_Darwin_arm64.tar.gz"
-      sha256 "508e83da67b603148e74443893980bee9a28dd6af84ca9f5b1fbb16a5a1d14f3"
+      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.1/fcli_0.1.1_Darwin_arm64.tar.gz"
+      sha256 "1a300cef0bd33c02dd1c856ec2741d63e1bb193b60628eb302581cf347b4c896"
 
       define_method(:install) do
         bin.install "fcli"
@@ -31,16 +31,16 @@ class Fcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.0/fcli_0.1.0_Linux_x86_64.tar.gz"
-      sha256 "d3188960492a3d0edd20f0762b3d62bca415f4433b9ad9596d8487228f69c9c5"
+      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.1/fcli_0.1.1_Linux_x86_64.tar.gz"
+      sha256 "1551ee7bdda7242440950f761caeab5ca54141d48acbd0f239b6da6294e9d04d"
       define_method(:install) do
         bin.install "fcli"
         generate_completions_from_executable(bin/"fcli", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.0/fcli_0.1.0_Linux_arm64.tar.gz"
-      sha256 "5c4d93824a9c1bbe85ca3538ab4cdefab4bcf83911dae59eac43117dc59cfb89"
+      url "https://github.com/FreeSign-io/fcli/releases/download/v0.1.1/fcli_0.1.1_Linux_arm64.tar.gz"
+      sha256 "f5d20a5b1a45b4f293413826eca3e14cb18fdbe3946734bafd6ca53f4ff0104d"
       define_method(:install) do
         bin.install "fcli"
         generate_completions_from_executable(bin/"fcli", "completion")
